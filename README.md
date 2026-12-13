@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Hassan
 
 Junior Software & AI Engineer 
+
 🎓 Graduated from  **FAST NUCES**  
 💻 Full-stack **MERN** developer  
 🧠 AI enthusiast — exploring intelligent systems & machine learning  
