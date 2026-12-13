@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Hassan
 
-🎓 Final year **BSCS** student at **FAST NUCES**  
+Junior Software & AI Engineer 
+🎓 Graduated from  **FAST NUCES**  
 💻 Full-stack **MERN** developer  
 🧠 AI enthusiast — exploring intelligent systems & machine learning  
 🚀 Passionate about building real-world apps, learning by doing, and sharing knowledge  
